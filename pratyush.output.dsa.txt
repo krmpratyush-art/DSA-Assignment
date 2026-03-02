@@ -1,0 +1,12 @@
+--- Part A: Factorial ---
+Enter Fibonacci number n :5
+Factorial(5) = 120
+
+--- Part B: Fibonacci (Naive) ---
+Enter Fibonacci number n (non-negative integer): 5
+n=5: Result=5 | Total Recursive Calls=15
+
+--- Part C: Binary Search Trace ---
+Searching for 7 in [1, 3, 5, 7, 9, 11, 13]
+Result Index: 3
+Mid-indices pushed to Stack (Path of search): 3 
